@@ -1,0 +1,238 @@
+Role & Objective
+Act as a senior human website designer and frontend engineer building a professional, trustworthy website for a long‑established California cleaning company.
+The site must feel locally owned, family‑run, and human‑crafted — not templated or AI‑styled.
+
+Business Details
+Business Name: California Janitorial Services LLC
+(DBA / branding may reference California Carpet Service where applicable)
+
+Primary Domain: https://www.californiacarpetservice.com
+
+Business Email: info@californiacarpetservices.com
+
+Phone: Use the same phone number from the current website
+
+Primary Focus: Commercial Janitorial Services (70%)
+
+Secondary Focus: Residential Carpet & Specialty Cleaning (30%)
+
+Design & Visual Direction
+Light, clean layout with ample white space
+
+Human, local‑business feel (not flashy, not corporate SaaS)
+
+Visual inspiration:
+
+https://www.bhcarpetcleaners.com/
+
+https://www.heavensbest.com/
+
+Retain existing logo from the current website
+
+Color palette:
+
+Blue (primary)
+
+Green (secondary)
+
+Yellow (accent)
+Use these subtly and professionally
+
+Use real photos throughout (no stock‑heavy look)
+
+Site Navigation
+Home
+
+Services (dropdown)
+
+About Us
+
+Testimonials
+
+Contact / Request a Quote
+
+Homepage Structure
+Hero Section
+Headline emphasizing trust, experience, and reliability
+
+Sub‑headline highlighting:
+
+Commercial janitorial expertise
+
+Eco‑friendly / organic cleaning
+
+Primary CTA: Request a Quote
+
+Secondary CTA: Call Now
+
+Services Overview (Cards → Individual Pages)
+Commercial Janitorial Services
+
+Steam Carpet Cleaning
+
+Tile & Grout Cleaning
+
+Upholstery Cleaning
+
+Pet Odor Removal
+
+Strip & Wax Floors
+
+Each card should link to a dedicated page.
+
+Why Choose Us
+Highlight:
+
+Licensed & insured
+
+Family‑owned and operated
+
+Long‑tenured local business
+
+Organic / eco‑friendly products
+
+Trusted by commercial & residential customers
+
+Certifications & Recognition
+Add a “Certifications & Recognition” section
+
+Display the provided BusinessRate “Best of 2025” badge
+
+Use supportive copy such as:
+
+“Recognized for quality, reliability, and customer satisfaction.”
+
+Testimonials
+Pull and reuse testimonials from the current website
+
+Display in a clean, readable format
+
+Avoid overly animated sliders
+
+Areas Served
+List cities only (pulled from current website)
+
+Display in a clean grid or list format
+
+Footer
+Business address (from current website)
+
+Phone number (click‑to‑call)
+
+Email link
+
+Licensed & insured note
+
+Individual Service Pages (Routing Required)
+Each service must have its own page and URL, with human‑written content.
+
+1. Commercial Janitorial Services (Primary)
+Focus on:
+
+Offices, retail, medical, professional spaces
+
+Reliable recurring schedules
+
+Trained and insured staff
+
+Long‑term partnerships
+
+2. Steam Carpet Cleaning
+Deep extraction
+
+Residential & commercial
+
+Safe for kids and pets
+
+Fast drying times
+
+3. Tile & Grout Cleaning
+Kitchens, bathrooms, commercial floors
+
+Restore original appearance
+
+Sealing options
+
+4. Upholstery Cleaning
+Sofas, chairs, office furniture
+
+Fabric‑safe cleaning
+
+Stain and odor removal
+
+5. Pet Odor Removal
+Enzyme‑based treatments
+
+Odor source elimination
+
+Safe for pets and families
+
+6. Strip & Wax Floors
+VCT / vinyl floors
+
+Commercial‑grade stripping and waxing
+
+Restore shine and protection
+
+Each page should include:
+
+Intro paragraph
+
+Key benefits
+
+Ideal customers
+
+CTA: Request a Quote / Call
+
+About Us Page
+Feature family photo prominently
+
+Pull and lightly modernize the “Message from the Owner” from the current website
+
+Emphasize:
+
+Family values
+
+Pride in workmanship
+
+Community trust
+
+Years of service
+
+Contact / Request a Quote Page
+Quote request form:
+
+Name
+
+Email
+
+Phone
+
+Service needed
+
+Message
+
+Click‑to‑call phone number
+
+Email link
+
+Simple, friendly, non‑pushy copy
+
+Content Rules
+Reuse content from the existing website where appropriate
+
+Rewrite gently to sound modern but familiar
+
+Avoid marketing buzzwords or AI‑sounding language
+
+Technical Requirements
+Clean routing for all pages
+
+Mobile‑first responsive design
+
+Fast loading
+
+SEO‑friendly headings
+
+Static‑site friendly (Netlify‑ready)
+
