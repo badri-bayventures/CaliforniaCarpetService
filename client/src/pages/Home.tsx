@@ -29,7 +29,7 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative py-20 md:py-28 overflow-hidden">
         <div 
-          className="absolute inset-0 bg-cover bg-center"
+          className="absolute inset-0 bg-contain bg-center bg-no-repeat md:bg-cover"
           style={{ backgroundImage: "url('/images/janitorial/janitorial-1.jpg')" }}
         />
         <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/40" />
@@ -267,7 +267,7 @@ export default function Home() {
               Areas We Serve
             </h2>
             <p className="text-muted-foreground max-w-2xl mx-auto">
-              Proudly serving communities throughout the greater Los Angeles area.
+              Proudly serving communities throughout the Central Valley and Bay Area.
             </p>
           </div>
 

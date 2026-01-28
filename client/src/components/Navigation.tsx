@@ -37,7 +37,7 @@ export function Navigation() {
             <img 
               src="/images/logo.png" 
               alt="California Carpet Cleaning" 
-              className="h-12 w-auto"
+              className="h-16 w-auto"
               data-testid="link-logo"
             />
           </Link>
@@ -124,12 +124,6 @@ export function Navigation() {
 
           {/* CTA Buttons */}
           <div className="hidden lg:flex items-center gap-2">
-            <a href={`tel:${businessInfo.phone}`}>
-              <Button variant="outline" className="gap-2" data-testid="button-call-header">
-                <Phone className="h-4 w-4" />
-                {businessInfo.phone}
-              </Button>
-            </a>
             <Link href="/contact">
               <Button data-testid="button-quote-header">Get a Quote</Button>
             </Link>

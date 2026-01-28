@@ -44,6 +44,9 @@ const galleryImages: GalleryImage[] = [
   
   // Tile & Grout images
   { src: "/images/tile-grout/tile&grout1.jpg", alt: "Tile and grout cleaning", category: "Tile & Grout" },
+  { src: "/images/floor/tile&grout2.jpg", alt: "Floor tile restoration", category: "Tile & Grout" },
+  { src: "/images/floor/tile&grout3.jpg", alt: "Professional tile cleaning", category: "Tile & Grout" },
+  { src: "/images/floor/tile&grout4.jpg", alt: "Grout deep cleaning", category: "Tile & Grout" },
   
   // Upholstery images
   { src: "/images/upholstery/upholstery1.jpg", alt: "Upholstery cleaning service", category: "Upholstery" },
