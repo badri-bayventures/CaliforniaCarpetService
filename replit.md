@@ -1,0 +1,79 @@
+# California Janitorial Services Website
+
+## Overview
+
+This is a professional website for California Janitorial Services LLC, a family-owned cleaning company serving California. The site showcases commercial janitorial services (primary focus ~70%) and residential carpet/specialty cleaning services (secondary focus ~30%). The design prioritizes a trustworthy, locally-owned business feel rather than a corporate or templated appearance.
+
+**Primary Domain:** https://www.californiacarpetservice.com  
+**Business Email:** info@californiacarpetservices.com
+
+## User Preferences
+
+Preferred communication style: Simple, everyday language.
+
+## System Architecture
+
+### Frontend Architecture
+- **Framework:** React 18 with TypeScript
+- **Routing:** Wouter (lightweight React router)
+- **State Management:** TanStack React Query for server state
+- **Styling:** Tailwind CSS with custom CSS variables for theming
+- **UI Components:** shadcn/ui component library (New York style variant)
+- **Build Tool:** Vite with React plugin
+
+The frontend follows a page-based architecture with reusable components. Pages are located in `client/src/pages/` with service-specific pages in a `services/` subdirectory. Shared components live in `client/src/components/`.
+
+### Backend Architecture
+- **Runtime:** Node.js with Express 5
+- **Language:** TypeScript compiled with tsx
+- **API Design:** RESTful endpoints under `/api/` prefix
+- **Build Process:** esbuild for server bundling, Vite for client
+
+The server handles quote request submissions and serves the static frontend in production. Development uses Vite's middleware mode for hot module replacement.
+
+### Data Storage
+- **ORM:** Drizzle ORM configured for PostgreSQL
+- **Schema Location:** `shared/schema.ts` (shared between client and server)
+- **Current Storage:** In-memory storage (`MemStorage` class) for quote requests
+- **Database Ready:** Drizzle config expects `DATABASE_URL` environment variable for PostgreSQL connection
+
+### Shared Code
+The `shared/` directory contains code used by both frontend and backend:
+- Form validation schemas using Zod
+- Service definitions and business information
+- TypeScript types for data structures
+
+### Color Palette
+- **Primary:** Blue (professional trust)
+- **Secondary:** Green (eco-friendly messaging)
+- **Accent:** Yellow (call-to-action highlights)
+
+Colors are defined as CSS custom properties in `client/src/index.css` supporting light/dark modes.
+
+## External Dependencies
+
+### Core Libraries
+- **React Query:** Server state management and API caching
+- **Zod:** Schema validation (shared between client and server)
+- **Drizzle ORM:** Database toolkit (PostgreSQL dialect configured)
+- **React Hook Form:** Form handling with Zod resolver
+
+### UI Framework
+- **Radix UI:** Accessible primitive components (dialog, dropdown, tabs, etc.)
+- **Tailwind CSS:** Utility-first styling
+- **Lucide React:** Icon library
+- **class-variance-authority:** Component variant management
+
+### Database
+- **PostgreSQL:** Target database (requires `DATABASE_URL` environment variable)
+- **connect-pg-simple:** Session storage for PostgreSQL
+
+### Build & Development
+- **Vite:** Frontend build tool with HMR
+- **esbuild:** Server bundling
+- **tsx:** TypeScript execution for development
+
+### Replit-Specific
+- **@replit/vite-plugin-runtime-error-modal:** Error overlay in development
+- **@replit/vite-plugin-cartographer:** Development tooling
+- **@replit/vite-plugin-dev-banner:** Development banner
