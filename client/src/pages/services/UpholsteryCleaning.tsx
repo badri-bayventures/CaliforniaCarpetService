@@ -75,17 +75,13 @@ export default function UpholsteryCleaning() {
               </div>
             </div>
             
-            {/* Image placeholder */}
-            <div className="aspect-[4/3] bg-muted rounded-lg flex items-center justify-center" data-testid="image-service-upholstery">
-              <div className="text-center p-8">
-                <Sofa className="h-16 w-16 text-muted-foreground/40 mx-auto mb-4" />
-                <p className="text-muted-foreground text-sm">
-                  Upholstery Cleaning Image
-                </p>
-                <p className="text-xs text-muted-foreground/60 mt-2">
-                  Upload to: /images/upholstery/
-                </p>
-              </div>
+            {/* Service Image */}
+            <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg" data-testid="image-service-upholstery">
+              <img 
+                src="/images/upholstery/upholstery1.jpg" 
+                alt="Upholstery cleaning service" 
+                className="w-full h-full object-cover"
+              />
             </div>
           </div>
         </div>

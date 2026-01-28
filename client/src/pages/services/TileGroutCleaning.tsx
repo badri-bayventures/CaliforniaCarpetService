@@ -75,17 +75,13 @@ export default function TileGroutCleaning() {
               </div>
             </div>
             
-            {/* Image placeholder */}
-            <div className="aspect-[4/3] bg-muted rounded-lg flex items-center justify-center" data-testid="image-service-tile">
-              <div className="text-center p-8">
-                <Grid3X3 className="h-16 w-16 text-muted-foreground/40 mx-auto mb-4" />
-                <p className="text-muted-foreground text-sm">
-                  Tile & Grout Cleaning Image
-                </p>
-                <p className="text-xs text-muted-foreground/60 mt-2">
-                  Upload to: /images/tile/
-                </p>
-              </div>
+            {/* Service Image */}
+            <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg" data-testid="image-service-tile">
+              <img 
+                src="/images/tile-grout/tile&grout1.jpg" 
+                alt="Tile and grout cleaning service" 
+                className="w-full h-full object-cover"
+              />
             </div>
           </div>
         </div>

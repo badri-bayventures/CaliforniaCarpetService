@@ -9,6 +9,7 @@ import { MobileCallButton } from "@/components/MobileCallButton";
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/Home";
 import About from "@/pages/About";
+import Gallery from "@/pages/Gallery";
 import Testimonials from "@/pages/Testimonials";
 import Contact from "@/pages/Contact";
 import CommercialJanitorial from "@/pages/services/CommercialJanitorial";
@@ -23,6 +24,7 @@ function Router() {
     <Switch>
       <Route path="/" component={Home} />
       <Route path="/about" component={About} />
+      <Route path="/gallery" component={Gallery} />
       <Route path="/testimonials" component={Testimonials} />
       <Route path="/contact" component={Contact} />
       <Route path="/services/commercial-janitorial" component={CommercialJanitorial} />

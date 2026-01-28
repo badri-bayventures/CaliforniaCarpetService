@@ -27,24 +27,28 @@ export default function Home() {
       />
     <div className="flex flex-col">
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-primary/5 via-background to-secondary/5 py-16 md:py-24">
-        <div className="container mx-auto px-4">
-          <div className="max-w-3xl mx-auto text-center">
+      <section className="relative py-20 md:py-28 overflow-hidden">
+        <div 
+          className="absolute inset-0 bg-cover bg-center"
+          style={{ backgroundImage: "url('/images/janitorial/janitorial-1.jpg')" }}
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/40" />
+        <div className="container mx-auto px-4 relative z-10">
+          <div className="max-w-2xl">
             <Badge variant="secondary" className="mb-4" data-testid="badge-hero">
               <Shield className="h-3 w-3 mr-1" />
               Licensed & Insured
             </Badge>
-            <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-foreground mb-6 leading-tight">
+            <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
               Your Trusted Local{" "}
-              <span className="text-primary">Cleaning Partner</span>
+              <span className="text-accent">Cleaning Partner</span>
             </h1>
-            <p className="text-lg md:text-xl text-muted-foreground mb-8 leading-relaxed">
+            <p className="text-lg md:text-xl text-gray-200 mb-8 leading-relaxed">
               Family-owned and operated, California Janitorial Services provides
               reliable commercial janitorial and residential cleaning solutions
-              using eco-friendly products. Trusted by businesses and homeowners
-              throughout California.
+              using eco-friendly products. Serving Tracy, Stockton, and the Central Valley.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <div className="flex flex-col sm:flex-row gap-4">
               <Link href="/contact">
                 <Button size="lg" className="gap-2 text-base" data-testid="button-hero-quote">
                   Request a Quote
@@ -52,9 +56,9 @@ export default function Home() {
                 </Button>
               </Link>
               <a href={`tel:${businessInfo.phone}`}>
-                <Button size="lg" variant="outline" className="gap-2 text-base" data-testid="button-hero-call">
+                <Button size="lg" variant="outline" className="gap-2 text-base bg-white/10 backdrop-blur border-white/30 text-white hover:bg-white/20" data-testid="button-hero-call">
                   <Phone className="h-4 w-4" />
-                  Call Now
+                  {businessInfo.phone}
                 </Button>
               </a>
             </div>
@@ -62,10 +66,10 @@ export default function Home() {
         </div>
 
         {/* Trust indicators */}
-        <div className="container mx-auto px-4 mt-12">
-          <div className="flex flex-wrap justify-center gap-6 md:gap-10 text-sm text-muted-foreground">
+        <div className="container mx-auto px-4 mt-12 relative z-10">
+          <div className="flex flex-wrap justify-center gap-6 md:gap-10 text-sm text-gray-200">
             <div className="flex items-center gap-2">
-              <CheckCircle className="h-4 w-4 text-secondary" />
+              <CheckCircle className="h-4 w-4 text-accent" />
               <span>Commercial Experts</span>
             </div>
             <div className="flex items-center gap-2">
@@ -73,7 +77,7 @@ export default function Home() {
               <span>Eco-Friendly Products</span>
             </div>
             <div className="flex items-center gap-2">
-              <Users className="h-4 w-4 text-secondary" />
+              <Users className="h-4 w-4 text-accent" />
               <span>Family-Owned</span>
             </div>
             <div className="flex items-center gap-2">

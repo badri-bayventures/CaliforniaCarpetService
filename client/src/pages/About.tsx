@@ -49,18 +49,14 @@ export default function About() {
       <section className="py-16 md:py-20 bg-background">
         <div className="container mx-auto px-4">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
-            {/* Image placeholder */}
+            {/* Company Image */}
             <div className="order-2 lg:order-1">
-              <div className="aspect-[4/3] bg-muted rounded-lg flex items-center justify-center" data-testid="image-about-family">
-                <div className="text-center p-8">
-                  <Users className="h-16 w-16 text-muted-foreground/40 mx-auto mb-4" />
-                  <p className="text-muted-foreground text-sm">
-                    Family Photo Placeholder
-                  </p>
-                  <p className="text-xs text-muted-foreground/60 mt-2">
-                    Upload to: /images/about/
-                  </p>
-                </div>
+              <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg" data-testid="image-about-family">
+                <img 
+                  src="/images/about/about1.jpg" 
+                  alt="California Janitorial Services team" 
+                  className="w-full h-full object-cover"
+                />
               </div>
             </div>
 

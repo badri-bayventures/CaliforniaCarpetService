@@ -75,17 +75,13 @@ export default function CommercialJanitorial() {
               </div>
             </div>
             
-            {/* Image placeholder */}
-            <div className="aspect-[4/3] bg-muted rounded-lg flex items-center justify-center" data-testid="image-service-janitorial">
-              <div className="text-center p-8">
-                <Building2 className="h-16 w-16 text-muted-foreground/40 mx-auto mb-4" />
-                <p className="text-muted-foreground text-sm">
-                  Commercial Janitorial Image
-                </p>
-                <p className="text-xs text-muted-foreground/60 mt-2">
-                  Upload to: /images/janitorial/
-                </p>
-              </div>
+            {/* Service Image */}
+            <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg" data-testid="image-service-janitorial">
+              <img 
+                src="/images/janitorial/janitorial-1.jpg" 
+                alt="Commercial janitorial cleaning services" 
+                className="w-full h-full object-cover"
+              />
             </div>
           </div>
         </div>
