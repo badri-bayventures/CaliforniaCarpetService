@@ -1,0 +1,133 @@
+{
+  "colorScheme": "light",
+  "fonts": [
+    {
+      "family": "sans-serif",
+      "count": 47
+    },
+    {
+      "family": "Arial",
+      "count": 23
+    },
+    {
+      "family": "helvetica-w01-light",
+      "count": 20
+    },
+    {
+      "family": "Helvetica",
+      "count": 19
+    },
+    {
+      "family": "serif",
+      "count": 11
+    },
+    {
+      "family": "futura-lt-w01-book",
+      "count": 8
+    },
+    {
+      "family": "georgia",
+      "count": 7
+    },
+    {
+      "family": "palatino",
+      "count": 7
+    },
+    {
+      "family": "book antiqua",
+      "count": 7
+    },
+    {
+      "family": "palatino linotype",
+      "count": 7
+    }
+  ],
+  "colors": {
+    "primary": "#0B2F5B",
+    "accent": "#0000EE",
+    "background": "#FFFFF6",
+    "textPrimary": "#202020",
+    "link": "#0000EE"
+  },
+  "typography": {
+    "fontFamilies": {
+      "primary": "Arial",
+      "heading": "Arial"
+    },
+    "fontStacks": {
+      "body": [
+        "Arial",
+        "Helvetica",
+        "sans-serif"
+      ],
+      "heading": [
+        "Arial",
+        "Helvetica",
+        "sans-serif"
+      ],
+      "paragraph": [
+        "georgia",
+        "palatino",
+        "book antiqua",
+        "palatino linotype",
+        "serif"
+      ]
+    },
+    "fontSizes": {
+      "h1": "10px",
+      "h2": "40px",
+      "body": "23px"
+    }
+  },
+  "spacing": {
+    "baseUnit": 4,
+    "borderRadius": "0px"
+  },
+  "components": {
+    "input": {
+      "background": "transparent",
+      "textColor": "#202020",
+      "borderColor": null,
+      "borderRadius": "0px",
+      "borderRadiusCorners": {
+        "topLeft": "0px",
+        "topRight": "0px",
+        "bottomRight": "0px",
+        "bottomLeft": "0px"
+      },
+      "shadow": "none"
+    }
+  },
+  "images": {
+    "logo": "File saved at: attached_assets/logo.png",
+    "favicon": "File saved at: attached_assets/favicon.ico",
+    "ogImage": null
+  },
+  "__framework_hints": [
+    "Wix.com Website Builder",
+    "bootstrap"
+  ],
+  "__llm_logo_reasoning": {
+    "selectedIndex": 0,
+    "reasoning": "Strong indicators: in header, no link (brand logos usually link to homepage, penalty), header location, visible, highest logo on page, reasonable size. Score: 62 (clear winner by 62 points)",
+    "confidence": 0.9
+  },
+  "__llm_button_reasoning": {
+    "primary": {
+      "index": -1,
+      "text": "N/A",
+      "reasoning": "LLM failed"
+    },
+    "secondary": {
+      "index": -1,
+      "text": "N/A",
+      "reasoning": "LLM failed"
+    },
+    "confidence": 0
+  },
+  "confidence": {
+    "buttons": 0,
+    "colors": 0,
+    "overall": 0
+  }
+}
