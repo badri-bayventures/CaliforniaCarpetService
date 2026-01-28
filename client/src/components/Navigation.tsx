@@ -18,6 +18,7 @@ export function Navigation() {
   const navLinks = [
     { href: "/", label: "Home" },
     { href: "/about", label: "About Us" },
+    { href: "/gallery", label: "Gallery" },
     { href: "/testimonials", label: "Testimonials" },
     { href: "/contact", label: "Contact" },
   ];
@@ -33,14 +34,12 @@ export function Navigation() {
         <div className="flex h-16 items-center justify-between gap-4">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2">
-            <div className="flex flex-col">
-              <span className="font-heading text-lg font-bold text-primary leading-tight" data-testid="link-logo">
-                California Janitorial
-              </span>
-              <span className="text-xs text-muted-foreground hidden sm:block">
-                Services LLC
-              </span>
-            </div>
+            <img 
+              src="/images/logo.png" 
+              alt="California Carpet Cleaning" 
+              className="h-12 w-auto"
+              data-testid="link-logo"
+            />
           </Link>
 
           {/* Desktop Navigation */}
