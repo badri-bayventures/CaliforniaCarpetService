@@ -29,7 +29,7 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative py-20 md:py-28 overflow-hidden">
         <div 
-          className="absolute inset-0 bg-contain bg-center bg-no-repeat md:bg-cover"
+          className="absolute inset-0 bg-cover bg-center"
           style={{ backgroundImage: "url('/images/janitorial/janitorial-1.jpg')" }}
         />
         <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/40" />
@@ -55,7 +55,7 @@ export default function Home() {
                   <ArrowRight className="h-4 w-4" />
                 </Button>
               </Link>
-              <a href={`tel:${businessInfo.phone}`}>
+              <a href={`tel:${businessInfo.phone}`} className="lg:hidden">
                 <Button size="lg" variant="outline" className="gap-2 text-base bg-white/10 backdrop-blur border-white/30 text-white hover:bg-white/20" data-testid="button-hero-call">
                   <Phone className="h-4 w-4" />
                   {businessInfo.phone}
