@@ -2,10 +2,23 @@
 
 ## Overview
 
-This is a professional website for California Janitorial Services LLC, a family-owned cleaning company serving California. The site showcases commercial janitorial services (primary focus ~70%) and residential carpet/specialty cleaning services (secondary focus ~30%). The design prioritizes a trustworthy, locally-owned business feel rather than a corporate or templated appearance.
+This is a professional website for California Janitorial Services LLC (DBA California Carpet Cleaning), a family-owned cleaning company serving Tracy, CA and the Central Valley. The site showcases commercial janitorial services (primary focus ~70%) and residential carpet/specialty cleaning services (secondary focus ~30%). The design prioritizes a trustworthy, locally-owned business feel rather than a corporate or templated appearance.
 
 **Primary Domain:** https://www.californiacarpetservice.com  
-**Business Email:** info@californiacarpetservices.com
+**Business Email:** info.californiajanitorservice@gmail.com  
+**Phone:** (925) 383-4060  
+**Address:** 1921 W. Kavanagh Ave, Tracy, CA 95376  
+**Owner:** Andres Chavez
+
+## Recent Changes (January 2026)
+- Added company logo to navigation header
+- Updated all service pages with actual images instead of placeholders
+- Created Gallery page with lightbox functionality and category filtering
+- Updated Home page hero with background image and dark overlay
+- Updated business info with correct Tracy, CA address and phone
+- Updated areas served to Central Valley and Bay Area cities
+- Generated images for pet-odor and strip-wax services
+- Added Gallery link to desktop and mobile navigation
 
 ## User Preferences
 
@@ -21,7 +34,11 @@ Preferred communication style: Simple, everyday language.
 - **UI Components:** shadcn/ui component library (New York style variant)
 - **Build Tool:** Vite with React plugin
 
-The frontend follows a page-based architecture with reusable components. Pages are located in `client/src/pages/` with service-specific pages in a `services/` subdirectory. Shared components live in `client/src/components/`.
+The frontend follows a page-based architecture with reusable components:
+- **Pages:** `client/src/pages/` (Home, About, Gallery, Testimonials, Contact)
+- **Service Pages:** `client/src/pages/services/` (6 service pages)
+- **Components:** `client/src/components/` (Navigation, Footer, MobileCallButton, etc.)
+- **Images:** `client/public/images/` organized by service category (janitorial, carpet, tile-grout, upholstery, pet-odor, strip-wax, about, hero)
 
 ### Backend Architecture
 - **Runtime:** Node.js with Express 5
