@@ -2,7 +2,8 @@ import { useState } from "react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { PageMeta } from "@/components/PageMeta";
-import { Dialog, DialogContent } from "@/components/ui/dialog";
+import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
+import { VisuallyHidden } from "@radix-ui/react-visually-hidden";
 import { Camera, X, ChevronLeft, ChevronRight } from "lucide-react";
 
 interface GalleryImage {
@@ -53,13 +54,9 @@ const galleryImages: GalleryImage[] = [
   
   // Strip & Wax images
   { src: "/images/strip-wax/strip-wax-1.png", alt: "Floor stripping and waxing", category: "Strip & Wax" },
-  
-  // Floor images
-  { src: "/images/floor/floor1.jpg", alt: "Floor maintenance", category: "Floor Care" },
-  { src: "/images/floor/floor3.jpg", alt: "Professional floor care", category: "Floor Care" },
 ];
 
-const categories = ["All", "Commercial Janitorial", "Carpet Cleaning", "Tile & Grout", "Upholstery", "Pet Odor Removal", "Strip & Wax", "Floor Care"];
+const categories = ["All", "Commercial Janitorial", "Carpet Cleaning", "Tile & Grout", "Upholstery", "Pet Odor Removal", "Strip & Wax"];
 
 export default function Gallery() {
   const [selectedCategory, setSelectedCategory] = useState("All");
@@ -174,7 +171,10 @@ export default function Gallery() {
 
         {/* Lightbox Dialog */}
         <Dialog open={selectedImageIndex !== null} onOpenChange={() => closeLightbox()}>
-          <DialogContent className="max-w-4xl p-0 bg-black/95 border-none">
+          <DialogContent className="max-w-4xl p-0 bg-black/95 border-none" aria-describedby={undefined}>
+            <VisuallyHidden>
+              <DialogTitle>Image Lightbox</DialogTitle>
+            </VisuallyHidden>
             {selectedImageIndex !== null && (
               <div className="relative">
                 <Button

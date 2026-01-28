@@ -91,6 +91,16 @@ export function Navigation() {
               </Button>
             </Link>
 
+            <Link href="/gallery">
+              <Button
+                variant={isActive("/gallery") ? "secondary" : "ghost"}
+                className="font-medium"
+                data-testid="nav-gallery"
+              >
+                Gallery
+              </Button>
+            </Link>
+
             <Link href="/testimonials">
               <Button
                 variant={isActive("/testimonials") ? "secondary" : "ghost"}
@@ -182,6 +192,16 @@ export function Navigation() {
                       data-testid="mobile-nav-about"
                     >
                       About Us
+                    </Button>
+                  </Link>
+
+                  <Link href="/gallery" onClick={() => setMobileMenuOpen(false)}>
+                    <Button
+                      variant={isActive("/gallery") ? "secondary" : "ghost"}
+                      className="w-full justify-start font-medium"
+                      data-testid="mobile-nav-gallery"
+                    >
+                      Gallery
                     </Button>
                   </Link>
 
