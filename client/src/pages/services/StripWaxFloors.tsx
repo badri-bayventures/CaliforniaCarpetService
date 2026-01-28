@@ -66,7 +66,7 @@ export default function StripWaxFloors() {
                     <ArrowRight className="h-4 w-4" />
                   </Button>
                 </Link>
-                <a href={`tel:${businessInfo.phone}`}>
+                <a href={`tel:${businessInfo.phone}`} className="lg:hidden">
                   <Button size="lg" variant="outline" className="gap-2" data-testid="button-service-call">
                     <Phone className="h-4 w-4" />
                     Call Now
@@ -249,7 +249,7 @@ export default function StripWaxFloors() {
                 <ArrowRight className="h-4 w-4" />
               </Button>
             </Link>
-            <a href={`tel:${businessInfo.phone}`}>
+            <a href={`tel:${businessInfo.phone}`} className="lg:hidden">
               <Button
                 size="lg"
                 variant="outline"

@@ -269,7 +269,7 @@ export default function About() {
                 <ArrowRight className="h-4 w-4" />
               </Button>
             </Link>
-            <a href={`tel:${businessInfo.phone}`}>
+            <a href={`tel:${businessInfo.phone}`} className="lg:hidden">
               <Button
                 size="lg"
                 variant="outline"

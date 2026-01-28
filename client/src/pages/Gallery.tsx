@@ -24,6 +24,8 @@ const galleryImages: GalleryImage[] = [
   { src: "/images/janitorial/janitorial13.jpg", alt: "Professional cleaning team", category: "Commercial Janitorial" },
   { src: "/images/janitorial/janitorial14.jpg", alt: "Building maintenance", category: "Commercial Janitorial" },
   { src: "/images/janitorial/janitorial15.jpg", alt: "Janitorial excellence", category: "Commercial Janitorial" },
+  { src: "/images/janitorial/janitorial16.jpg", alt: "Commercial space cleaning", category: "Commercial Janitorial" },
+  { src: "/images/janitorial/janitorial17.jpg", alt: "Professional janitorial team", category: "Commercial Janitorial" },
   { src: "/images/janitorial/janitorial-before.jpg", alt: "Before commercial cleaning", category: "Commercial Janitorial" },
   { src: "/images/janitorial/janitorial-after.jpg", alt: "After commercial cleaning", category: "Commercial Janitorial" },
   
@@ -44,6 +46,8 @@ const galleryImages: GalleryImage[] = [
   
   // Tile & Grout images
   { src: "/images/tile-grout/tile&grout1.jpg", alt: "Tile and grout cleaning", category: "Tile & Grout" },
+  { src: "/images/tile-grout/tile&grout5.webp", alt: "Professional tile care", category: "Tile & Grout" },
+  { src: "/images/tile-grout/tile&grout6.jpg", alt: "Deep grout cleaning", category: "Tile & Grout" },
   { src: "/images/floor/tile&grout2.jpg", alt: "Floor tile restoration", category: "Tile & Grout" },
   { src: "/images/floor/tile&grout3.jpg", alt: "Professional tile cleaning", category: "Tile & Grout" },
   { src: "/images/floor/tile&grout4.jpg", alt: "Grout deep cleaning", category: "Tile & Grout" },
@@ -54,12 +58,25 @@ const galleryImages: GalleryImage[] = [
   
   // Pet Odor images
   { src: "/images/pet-odor/pet-odor-1.png", alt: "Pet odor removal treatment", category: "Pet Odor Removal" },
+  { src: "/images/pet-odor/pet-odor1.webp", alt: "Pet stain treatment", category: "Pet Odor Removal" },
+  { src: "/images/pet-odor/pet-odor2.webp", alt: "Odor elimination service", category: "Pet Odor Removal" },
   
   // Strip & Wax images
   { src: "/images/strip-wax/strip-wax-1.png", alt: "Floor stripping and waxing", category: "Strip & Wax" },
+  
+  // Equipment images
+  { src: "/images/equipments/equipments1.jpg", alt: "Professional cleaning equipment", category: "Equipment" },
+  { src: "/images/equipments/equipments 2.jpg", alt: "Cleaning machinery", category: "Equipment" },
+  { src: "/images/equipments/equipments3.jpg", alt: "Commercial cleaning tools", category: "Equipment" },
+  { src: "/images/equipments/equipments4.jpg", alt: "Industrial equipment", category: "Equipment" },
+  { src: "/images/equipments/equipments5.jpg", alt: "Professional-grade machines", category: "Equipment" },
+  { src: "/images/equipments/equipments6.jpg", alt: "Cleaning equipment setup", category: "Equipment" },
+  { src: "/images/equipments/equipments7.jpg", alt: "High-quality cleaning tools", category: "Equipment" },
+  { src: "/images/equipments/equipments9.jpg", alt: "Advanced cleaning equipment", category: "Equipment" },
+  { src: "/images/equipments/equipments10.jpg", alt: "Full equipment lineup", category: "Equipment" },
 ];
 
-const categories = ["All", "Commercial Janitorial", "Carpet Cleaning", "Tile & Grout", "Upholstery", "Pet Odor Removal", "Strip & Wax"];
+const categories = ["All", "Commercial Janitorial", "Carpet Cleaning", "Tile & Grout", "Upholstery", "Pet Odor Removal", "Strip & Wax", "Equipment"];
 
 export default function Gallery() {
   const [selectedCategory, setSelectedCategory] = useState("All");

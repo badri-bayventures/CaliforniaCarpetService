@@ -95,7 +95,7 @@ export default function Contact() {
             <p className="text-sm text-muted-foreground">
               Need immediate assistance?
             </p>
-            <a href={`tel:${businessInfo.phone}`}>
+            <a href={`tel:${businessInfo.phone}`} className="lg:hidden">
               <Button className="gap-2" data-testid="button-call-after-submit">
                 <Phone className="h-4 w-4" />
                 Call {businessInfo.phone}
@@ -363,7 +363,7 @@ export default function Contact() {
                   <p className="text-primary-foreground/80 text-sm mb-4">
                     Call us now for a quick response to your cleaning needs.
                   </p>
-                  <a href={`tel:${businessInfo.phone}`}>
+                  <a href={`tel:${businessInfo.phone}`} className="lg:hidden">
                     <Button
                       variant="secondary"
                       className="gap-2"

@@ -206,14 +206,18 @@ export default function Home() {
           <div className="flex justify-center">
             <Card className="max-w-md" data-testid="card-certification">
               <CardContent className="p-8 text-center">
-                <div className="w-20 h-20 rounded-full bg-accent/20 flex items-center justify-center mx-auto mb-4">
-                  <Award className="h-10 w-10 text-accent" />
+                <div className="flex justify-center mb-4">
+                  <img 
+                    src="/images/certifications/cert1.png" 
+                    alt="Professional certification" 
+                    className="max-h-40 w-auto object-contain"
+                  />
                 </div>
                 <h3 className="font-heading text-xl font-bold mb-2">
-                  BusinessRate Best of 2025
+                  Certified Professional Service
                 </h3>
                 <p className="text-muted-foreground text-sm">
-                  Awarded for excellence in commercial cleaning services and
+                  Recognized for excellence in commercial cleaning services and
                   outstanding customer satisfaction ratings.
                 </p>
                 <div className="flex justify-center gap-1 mt-4">
@@ -304,7 +308,7 @@ export default function Home() {
                 <ArrowRight className="h-4 w-4" />
               </Button>
             </Link>
-            <a href={`tel:${businessInfo.phone}`}>
+            <a href={`tel:${businessInfo.phone}`} className="lg:hidden">
               <Button
                 size="lg"
                 variant="outline"
