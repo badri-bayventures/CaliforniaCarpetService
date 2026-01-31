@@ -5,7 +5,7 @@
 This is a professional website for California Janitorial Services LLC (DBA California Carpet Cleaning), a family-owned cleaning company serving Tracy, CA and the Central Valley. The site showcases commercial janitorial services (primary focus ~70%) and residential carpet/specialty cleaning services (secondary focus ~30%). The design prioritizes a trustworthy, locally-owned business feel rather than a corporate or templated appearance.
 
 **Primary Domain:** https://www.californiacarpetservice.com  
-**Business Email:** info@californiacarpetservices.com  
+**Business Email:** info@californiacarpetservice.com  
 **Phone:** (925) 383-4060  
 **Address:** 1921 W. Kavanagh Ave, Tracy, CA 95376  
 **Owner:** Andres Chavez

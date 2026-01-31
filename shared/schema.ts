@@ -154,7 +154,7 @@ export const businessInfo = {
   name: "California Janitorial Services LLC",
   dba: "California Carpet Cleaning",
   phone: "(925) 383-4060",
-  email: "info@californiacarpetservices.com",
+  email: "info@californiacarpetservice.com",
   address: "1921 W. Kavanagh Ave, Tracy, CA 95376",
   website: "https://www.californiacarpetservice.com",
   owner: "Andres Chavez",
