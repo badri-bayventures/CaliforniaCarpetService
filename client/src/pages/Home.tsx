@@ -32,7 +32,9 @@ export default function Home() {
           className="absolute inset-0 bg-cover bg-top"
           style={{ backgroundImage: "url('/images/janitorial/janitorial-1.jpg')" }}
         />
-        <div className="absolute inset-0 bg-gradient-to-b md:bg-gradient-to-r from-black/85 via-black/70 to-black/50" />
+        <div className="absolute inset-0 bg-gradient-to-b md:bg-gradient-to-r from-black/90 via-black/75 to-black/60" />
+        {/* Additional overlay to hide background text in center-right area */}
+        <div className="absolute inset-0 bg-gradient-to-t from-transparent via-black/30 to-black/40" />
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-2xl">
             <Badge variant="secondary" className="mb-4" data-testid="badge-hero">
@@ -90,10 +92,9 @@ export default function Home() {
 
       {/* Services Section with Van Animation */}
       <section className="relative py-16 md:py-20 bg-background overflow-visible">
-        {/* Van Animation - Absolutely positioned, overlaps from top */}
+        {/* Van Animation - Positioned to overlap 'Our Services' section, not hero */}
         <div 
-          className="hidden md:block absolute top-0 left-0 right-0 z-10 pointer-events-none"
-          style={{ transform: "translateY(-50%)" }}
+          className="hidden md:block absolute top-4 left-0 right-0 z-10 pointer-events-none"
         >
           <div
             style={{
@@ -103,7 +104,7 @@ export default function Home() {
             <img 
               src="/images/van-animation/van-animation.png" 
               alt="California Janitorial Services Van"
-              className="w-auto h-auto max-h-24 lg:max-h-28 object-contain"
+              className="w-auto h-auto max-h-32 lg:max-h-40 object-contain"
             />
           </div>
         </div>
