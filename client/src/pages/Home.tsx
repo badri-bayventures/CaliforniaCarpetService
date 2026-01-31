@@ -86,41 +86,29 @@ export default function Home() {
             </div>
           </div>
         </div>
-        {/* Van Animation - positioned absolutely within hero */}
+      </section>
+
+      {/* Van Animation Section - Desktop Only */}
+      <section className="hidden md:block py-4 bg-gradient-to-r from-primary/5 to-secondary/5 overflow-hidden">
         <div 
-          className="absolute bottom-6 left-4 md:left-8 z-[5] pointer-events-none hidden md:block"
+          className="van-animation-container"
           style={{
-            animation: "slideInVan 1.3s ease-out forwards",
+            animation: "slideInVan 1.8s ease-out forwards",
           }}
         >
-          <div 
-            className="relative h-20 md:h-28 w-32 md:w-44 overflow-hidden"
-            style={{
-              maskImage: "linear-gradient(to right, black 60%, transparent 100%), linear-gradient(to bottom, black 85%, transparent 100%)",
-              WebkitMaskImage: "linear-gradient(to right, black 60%, transparent 100%), linear-gradient(to bottom, black 85%, transparent 100%)",
-              maskComposite: "intersect",
-              WebkitMaskComposite: "source-in",
-            }}
-          >
-            <img 
-              src="/images/equipments/equipments5.jpg" 
-              alt="California Janitorial Services Van"
-              className="w-full h-full object-cover object-left"
-              style={{
-                filter: "drop-shadow(2px 4px 6px rgba(0,0,0,0.5))",
-              }}
-            />
-          </div>
+          <img 
+            src="/images/van-animation/van-animation.png" 
+            alt="California Janitorial Services Van"
+            className="h-16 lg:h-20 w-auto object-contain"
+          />
         </div>
         <style>{`
           @keyframes slideInVan {
             0% {
-              transform: translateX(-150%);
-              opacity: 0;
+              transform: translateX(-100%);
             }
             100% {
-              transform: translateX(0);
-              opacity: 1;
+              transform: translateX(75vw);
             }
           }
         `}</style>
