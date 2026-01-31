@@ -316,52 +316,60 @@ export default function Gallery() {
 
         {/* Lightbox Dialog */}
         <Dialog open={selectedImageIndex !== null} onOpenChange={() => closeLightbox()}>
-          <DialogContent className="max-w-4xl p-0 bg-black/95 border-none" aria-describedby={undefined}>
+          <DialogContent 
+            className="max-w-[95vw] md:max-w-4xl p-0 bg-black/95 border-none shadow-2xl [&>button]:hidden" 
+            aria-describedby={undefined}
+          >
             <VisuallyHidden>
               <DialogTitle>Image Lightbox</DialogTitle>
             </VisuallyHidden>
             {selectedImageIndex !== null && (
               <div className="relative">
+                {/* Close button */}
                 <Button
                   variant="ghost"
                   size="icon"
-                  className="absolute top-4 right-4 z-10 text-white hover:bg-white/20"
                   onClick={closeLightbox}
+                  className="absolute top-2 right-2 z-20 rounded-full bg-white/10 text-white border-none"
                   data-testid="lightbox-close"
                 >
-                  <X className="h-6 w-6" />
+                  <X className="h-5 w-5" />
                 </Button>
                 
+                {/* Previous button */}
                 <Button
                   variant="ghost"
                   size="icon"
-                  className="absolute left-4 top-1/2 -translate-y-1/2 z-10 text-white hover:bg-white/20"
                   onClick={goToPrevious}
+                  className="absolute left-2 top-1/2 -translate-y-1/2 z-20 rounded-full bg-white/10 text-white border-none"
                   data-testid="lightbox-prev"
                 >
-                  <ChevronLeft className="h-8 w-8" />
+                  <ChevronLeft className="h-6 w-6" />
                 </Button>
                 
+                {/* Next button */}
                 <Button
                   variant="ghost"
                   size="icon"
-                  className="absolute right-4 top-1/2 -translate-y-1/2 z-10 text-white hover:bg-white/20"
                   onClick={goToNext}
+                  className="absolute right-2 top-1/2 -translate-y-1/2 z-20 rounded-full bg-white/10 text-white border-none"
                   data-testid="lightbox-next"
                 >
-                  <ChevronRight className="h-8 w-8" />
+                  <ChevronRight className="h-6 w-6" />
                 </Button>
                 
-                <div className="flex items-center justify-center min-h-[60vh] p-8">
+                {/* Image container */}
+                <div className="flex items-center justify-center min-h-[50vh] md:min-h-[60vh] p-4">
                   <img
                     src={filteredImages[selectedImageIndex].src}
                     alt={filteredImages[selectedImageIndex].alt}
-                    className="max-w-full max-h-[70vh] object-contain"
+                    className="max-w-full max-h-[75vh] object-contain rounded-lg"
                   />
                 </div>
                 
-                <div className="absolute bottom-4 left-0 right-0 text-center">
-                  <Badge variant="secondary">
+                {/* Caption */}
+                <div className="absolute bottom-4 left-0 right-0 text-center pointer-events-none">
+                  <Badge variant="secondary" className="pointer-events-auto">
                     {filteredImages[selectedImageIndex].category}
                   </Badge>
                   <p className="text-white/80 text-sm mt-2">

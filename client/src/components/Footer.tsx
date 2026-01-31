@@ -28,7 +28,7 @@ export function Footer() {
             </div>
             <div className="flex items-center gap-4 mt-4">
               <a 
-                href="https://www.facebook.com/californiacarpetservices" 
+                href="https://www.facebook.com/janitorialarea/" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="text-muted-foreground"
@@ -37,7 +37,7 @@ export function Footer() {
                 <SiFacebook className="h-5 w-5" />
               </a>
               <a 
-                href="https://www.instagram.com/californiacarpetservices" 
+                href="https://www.instagram.com/californiacarpetservice/" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="text-muted-foreground"

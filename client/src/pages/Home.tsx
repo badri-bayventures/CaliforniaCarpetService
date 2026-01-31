@@ -86,18 +86,28 @@ export default function Home() {
             </div>
           </div>
         </div>
-      </section>
-
-      {/* Van Animation Section */}
-      <section className="py-8 bg-muted/20 overflow-hidden">
-        <div className="container mx-auto px-4">
-          <div className="relative h-24 md:h-32">
+        {/* Van Animation - positioned absolutely within hero */}
+        <div 
+          className="absolute bottom-6 left-4 md:left-8 z-[5] pointer-events-none hidden md:block"
+          style={{
+            animation: "slideInVan 1.3s ease-out forwards",
+          }}
+        >
+          <div 
+            className="relative h-20 md:h-28 w-32 md:w-44 overflow-hidden"
+            style={{
+              maskImage: "linear-gradient(to right, black 60%, transparent 100%), linear-gradient(to bottom, black 85%, transparent 100%)",
+              WebkitMaskImage: "linear-gradient(to right, black 60%, transparent 100%), linear-gradient(to bottom, black 85%, transparent 100%)",
+              maskComposite: "intersect",
+              WebkitMaskComposite: "source-in",
+            }}
+          >
             <img 
               src="/images/equipments/equipments5.jpg" 
               alt="California Janitorial Services Van"
-              className="h-full w-auto object-contain animate-slide-in-van"
+              className="w-full h-full object-cover object-left"
               style={{
-                animation: "slideInVan 2s ease-out forwards",
+                filter: "drop-shadow(2px 4px 6px rgba(0,0,0,0.5))",
               }}
             />
           </div>
@@ -105,7 +115,7 @@ export default function Home() {
         <style>{`
           @keyframes slideInVan {
             0% {
-              transform: translateX(-100%);
+              transform: translateX(-150%);
               opacity: 0;
             }
             100% {

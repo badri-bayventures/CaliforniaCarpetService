@@ -173,7 +173,6 @@ export default function UpholsteryCleaning() {
                 <ul className="space-y-2 text-sm text-muted-foreground">
                   <li>Velvet</li>
                   <li>Chenille</li>
-                  <li>Suede</li>
                   <li>Blended Fabrics</li>
                 </ul>
               </CardContent>

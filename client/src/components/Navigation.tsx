@@ -126,7 +126,7 @@ export function Navigation() {
           {/* CTA Buttons */}
           <div className="hidden lg:flex items-center gap-3">
             <a 
-              href="https://www.facebook.com/californiacarpetservices" 
+              href="https://www.facebook.com/janitorialarea/" 
               target="_blank" 
               rel="noopener noreferrer"
               className="text-muted-foreground"
@@ -135,7 +135,7 @@ export function Navigation() {
               <SiFacebook className="h-5 w-5" />
             </a>
             <a 
-              href="https://www.instagram.com/californiacarpetservices" 
+              href="https://www.instagram.com/californiacarpetservice/" 
               target="_blank" 
               rel="noopener noreferrer"
               className="text-muted-foreground"
