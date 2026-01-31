@@ -29,7 +29,7 @@ export default function Home() {
       {/* Hero Section */}
       <section className="relative py-16 md:py-28 overflow-hidden min-h-[500px] md:min-h-0">
         <div 
-          className="absolute inset-0 bg-cover bg-center md:bg-center bg-[position:30%_center]"
+          className="absolute inset-0 bg-cover bg-top"
           style={{ backgroundImage: "url('/images/janitorial/janitorial-1.jpg')" }}
         />
         <div className="absolute inset-0 bg-gradient-to-b md:bg-gradient-to-r from-black/85 via-black/70 to-black/50" />
@@ -88,19 +88,24 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Van Animation Section - Desktop Only */}
-      <section className="hidden md:block py-4 bg-gradient-to-r from-primary/5 to-secondary/5 overflow-hidden">
+      {/* Services Section with Van Animation */}
+      <section className="relative py-16 md:py-20 bg-background overflow-visible">
+        {/* Van Animation - Absolutely positioned, overlaps from top */}
         <div 
-          className="van-animation-container"
-          style={{
-            animation: "slideInVan 1.8s ease-out forwards",
-          }}
+          className="hidden md:block absolute top-0 left-0 right-0 z-10 pointer-events-none"
+          style={{ transform: "translateY(-50%)" }}
         >
-          <img 
-            src="/images/van-animation/van-animation.png" 
-            alt="California Janitorial Services Van"
-            className="h-16 lg:h-20 w-auto object-contain"
-          />
+          <div
+            style={{
+              animation: "slideInVan 2.8s ease-out forwards",
+            }}
+          >
+            <img 
+              src="/images/van-animation/van-animation.png" 
+              alt="California Janitorial Services Van"
+              className="w-auto h-auto max-h-24 lg:max-h-28 object-contain"
+            />
+          </div>
         </div>
         <style>{`
           @keyframes slideInVan {
@@ -108,14 +113,11 @@ export default function Home() {
               transform: translateX(-100%);
             }
             100% {
-              transform: translateX(75vw);
+              transform: translateX(70vw);
             }
           }
         `}</style>
-      </section>
 
-      {/* Services Section */}
-      <section className="py-16 md:py-20 bg-background">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <Badge variant="outline" className="mb-4">Our Services</Badge>
