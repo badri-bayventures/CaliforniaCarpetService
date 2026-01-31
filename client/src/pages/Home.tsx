@@ -102,9 +102,10 @@ export default function Home() {
             }}
           >
             <img 
-              src="/images/van-animation/van-clean.png" 
+              src="/images/van-animation/van-animation.png" 
               alt="California Janitorial Services Van"
               className="w-auto h-auto max-h-40 lg:max-h-48 object-contain"
+              style={{ mixBlendMode: "multiply" }}
             />
           </div>
         </div>
@@ -114,7 +115,7 @@ export default function Home() {
               transform: translateX(-100%);
             }
             100% {
-              transform: translateX(75vw);
+              transform: translateX(80vw);
             }
           }
         `}</style>
