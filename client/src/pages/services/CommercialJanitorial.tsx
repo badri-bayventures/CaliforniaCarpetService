@@ -62,7 +62,7 @@ export default function CommercialJanitorial() {
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/contact">
                   <Button size="lg" className="gap-2" data-testid="button-service-quote">
-                    Request a Quote
+                    Get a Quote
                     <ArrowRight className="h-4 w-4" />
                   </Button>
                 </Link>
@@ -165,13 +165,16 @@ export default function CommercialJanitorial() {
 
             <Card>
               <CardContent className="p-6">
-                <h3 className="font-heading font-semibold mb-3">Monthly Extras</h3>
+                <h3 className="font-heading font-semibold mb-3">Extra Services (Additional Charge)</h3>
                 <ul className="space-y-2 text-sm text-muted-foreground">
                   <li>Carpet deep cleaning</li>
                   <li>Floor waxing and buffing</li>
                   <li>Light fixture cleaning</li>
                   <li>Vent and duct cleaning</li>
                 </ul>
+                <p className="text-xs text-muted-foreground/70 mt-3 italic">
+                  *These services are not included in standard janitorial plans and are billed separately.
+                </p>
               </CardContent>
             </Card>
           </div>

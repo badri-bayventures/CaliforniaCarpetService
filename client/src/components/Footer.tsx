@@ -1,5 +1,6 @@
 import { Link } from "wouter";
 import { Phone, Mail, MapPin, Shield, Clock, Leaf } from "lucide-react";
+import { SiFacebook, SiInstagram } from "react-icons/si";
 import { services, businessInfo } from "@shared/schema";
 
 export function Footer() {
@@ -24,6 +25,26 @@ export function Footer() {
             <div className="flex items-center gap-2 text-sm">
               <Leaf className="h-4 w-4 text-secondary" />
               <span className="text-muted-foreground">Eco-Friendly Products</span>
+            </div>
+            <div className="flex items-center gap-4 mt-4">
+              <a 
+                href="https://www.facebook.com/californiacarpetservices" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-muted-foreground"
+                data-testid="link-facebook-footer"
+              >
+                <SiFacebook className="h-5 w-5" />
+              </a>
+              <a 
+                href="https://www.instagram.com/californiacarpetservices" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-muted-foreground"
+                data-testid="link-instagram-footer"
+              >
+                <SiInstagram className="h-5 w-5" />
+              </a>
             </div>
           </div>
 

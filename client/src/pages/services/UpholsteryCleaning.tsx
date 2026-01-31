@@ -62,7 +62,7 @@ export default function UpholsteryCleaning() {
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/contact">
                   <Button size="lg" className="gap-2" data-testid="button-service-quote">
-                    Request a Quote
+                    Get a Quote
                     <ArrowRight className="h-4 w-4" />
                   </Button>
                 </Link>
@@ -171,9 +171,9 @@ export default function UpholsteryCleaning() {
               <CardContent className="p-6 text-center">
                 <h3 className="font-heading font-semibold mb-3">Specialty Materials</h3>
                 <ul className="space-y-2 text-sm text-muted-foreground">
-                  <li>Leather</li>
                   <li>Velvet</li>
                   <li>Chenille</li>
+                  <li>Suede</li>
                   <li>Blended Fabrics</li>
                 </ul>
               </CardContent>

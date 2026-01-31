@@ -145,7 +145,7 @@ export default function Contact() {
               <Card>
                 <CardContent className="p-6 md:p-8">
                   <h2 className="font-heading text-2xl font-bold text-foreground mb-6">
-                    Request a Quote
+                    Get a Quote
                   </h2>
                   <Form {...form}>
                     <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">

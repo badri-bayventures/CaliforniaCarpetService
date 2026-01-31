@@ -134,7 +134,7 @@ export default function Testimonials() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
               <Button size="lg" variant="secondary" className="gap-2 text-base" data-testid="button-testimonials-cta-quote">
-                Request a Quote
+                Get a Quote
                 <ArrowRight className="h-4 w-4" />
               </Button>
             </Link>

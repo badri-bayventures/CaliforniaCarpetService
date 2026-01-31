@@ -62,7 +62,7 @@ export default function PetOdorRemoval() {
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/contact">
                   <Button size="lg" className="gap-2" data-testid="button-service-quote">
-                    Request a Quote
+                    Get a Quote
                     <ArrowRight className="h-4 w-4" />
                   </Button>
                 </Link>

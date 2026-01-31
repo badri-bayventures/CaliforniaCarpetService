@@ -8,7 +8,8 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
-import { Menu, ChevronDown, Phone, X } from "lucide-react";
+import { Menu, ChevronDown, Phone } from "lucide-react";
+import { SiFacebook, SiInstagram } from "react-icons/si";
 import { services, businessInfo } from "@shared/schema";
 
 export function Navigation() {
@@ -66,7 +67,7 @@ export function Navigation() {
                   <ChevronDown className="h-4 w-4" />
                 </Button>
               </DropdownMenuTrigger>
-              <DropdownMenuContent align="center" className="w-56">
+              <DropdownMenuContent align="center" className="w-56 z-[10000]">
                 {services.map((service) => (
                   <DropdownMenuItem key={service.id} asChild>
                     <Link
@@ -123,7 +124,25 @@ export function Navigation() {
           </nav>
 
           {/* CTA Buttons */}
-          <div className="hidden lg:flex items-center gap-2">
+          <div className="hidden lg:flex items-center gap-3">
+            <a 
+              href="https://www.facebook.com/californiacarpetservices" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="text-muted-foreground"
+              data-testid="link-facebook-header"
+            >
+              <SiFacebook className="h-5 w-5" />
+            </a>
+            <a 
+              href="https://www.instagram.com/californiacarpetservices" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="text-muted-foreground"
+              data-testid="link-instagram-header"
+            >
+              <SiInstagram className="h-5 w-5" />
+            </a>
             <Link href="/contact">
               <Button data-testid="button-quote-header">Get a Quote</Button>
             </Link>

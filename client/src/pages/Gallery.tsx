@@ -1,10 +1,12 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
+import { Link } from "wouter";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
 import { PageMeta } from "@/components/PageMeta";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { VisuallyHidden } from "@radix-ui/react-visually-hidden";
-import { Camera, X, ChevronLeft, ChevronRight } from "lucide-react";
+import { Camera, X, ChevronLeft, ChevronRight, Building2, Sparkles, Grid3X3, Sofa, PawPrint, Layers, ArrowRight } from "lucide-react";
 
 interface GalleryImage {
   src: string;
@@ -12,8 +14,67 @@ interface GalleryImage {
   category: string;
 }
 
+interface ServiceCategory {
+  id: string;
+  title: string;
+  icon: any;
+  category: string;
+  featuredImage: string;
+  href: string;
+}
+
+const serviceCategories: ServiceCategory[] = [
+  {
+    id: "janitorial",
+    title: "Commercial Janitorial",
+    icon: Building2,
+    category: "Commercial Janitorial",
+    featuredImage: "/images/janitorial/janitorial-1.jpg",
+    href: "/services/commercial-janitorial",
+  },
+  {
+    id: "carpet",
+    title: "Carpet Cleaning",
+    icon: Sparkles,
+    category: "Carpet Cleaning",
+    featuredImage: "/images/carpet/carpet 1.jpg",
+    href: "/services/steam-carpet-cleaning",
+  },
+  {
+    id: "tile",
+    title: "Tile & Grout",
+    icon: Grid3X3,
+    category: "Tile & Grout",
+    featuredImage: "/images/tile-grout/tile&grout1.jpg",
+    href: "/services/tile-grout-cleaning",
+  },
+  {
+    id: "upholstery",
+    title: "Upholstery",
+    icon: Sofa,
+    category: "Upholstery",
+    featuredImage: "/images/upholstery/upholstery1.jpg",
+    href: "/services/upholstery-cleaning",
+  },
+  {
+    id: "pet-odor",
+    title: "Pet Odor Removal",
+    icon: PawPrint,
+    category: "Pet Odor Removal",
+    featuredImage: "/images/pet-odor/pet-odor-1.png",
+    href: "/services/pet-odor-removal",
+  },
+  {
+    id: "strip-wax",
+    title: "Strip & Wax",
+    icon: Layers,
+    category: "Strip & Wax",
+    featuredImage: "/images/strip-wax/strip-wax-1.png",
+    href: "/services/strip-wax-floors",
+  },
+];
+
 const galleryImages: GalleryImage[] = [
-  // Janitorial images
   { src: "/images/janitorial/janitorial-1.jpg", alt: "Commercial janitorial cleaning", category: "Commercial Janitorial" },
   { src: "/images/janitorial/janitorial 2.jpg", alt: "Office cleaning service", category: "Commercial Janitorial" },
   { src: "/images/janitorial/janitorial4.jpg", alt: "Professional janitorial work", category: "Commercial Janitorial" },
@@ -29,7 +90,6 @@ const galleryImages: GalleryImage[] = [
   { src: "/images/janitorial/janitorial-before.jpg", alt: "Before commercial cleaning", category: "Commercial Janitorial" },
   { src: "/images/janitorial/janitorial-after.jpg", alt: "After commercial cleaning", category: "Commercial Janitorial" },
   
-  // Carpet images
   { src: "/images/carpet/carpet 1.jpg", alt: "Carpet cleaning service", category: "Carpet Cleaning" },
   { src: "/images/carpet/carpet-2.jpg", alt: "Steam carpet cleaning", category: "Carpet Cleaning" },
   { src: "/images/carpet/carpet3.jpg", alt: "Professional carpet care", category: "Carpet Cleaning" },
@@ -44,7 +104,6 @@ const galleryImages: GalleryImage[] = [
   { src: "/images/carpet/carpet-after2.jpg", alt: "Carpet restoration result", category: "Carpet Cleaning" },
   { src: "/images/carpet/carpet-after3.jpg", alt: "Professional carpet results", category: "Carpet Cleaning" },
   
-  // Tile & Grout images
   { src: "/images/tile-grout/tile&grout1.jpg", alt: "Tile and grout cleaning", category: "Tile & Grout" },
   { src: "/images/tile-grout/tile&grout5.webp", alt: "Professional tile care", category: "Tile & Grout" },
   { src: "/images/tile-grout/tile&grout6.jpg", alt: "Deep grout cleaning", category: "Tile & Grout" },
@@ -52,19 +111,15 @@ const galleryImages: GalleryImage[] = [
   { src: "/images/floor/tile&grout3.jpg", alt: "Professional tile cleaning", category: "Tile & Grout" },
   { src: "/images/floor/tile&grout4.jpg", alt: "Grout deep cleaning", category: "Tile & Grout" },
   
-  // Upholstery images
   { src: "/images/upholstery/upholstery1.jpg", alt: "Upholstery cleaning service", category: "Upholstery" },
   { src: "/images/upholstery/upholstery3.jpg", alt: "Furniture cleaning", category: "Upholstery" },
   
-  // Pet Odor images
   { src: "/images/pet-odor/pet-odor-1.png", alt: "Pet odor removal treatment", category: "Pet Odor Removal" },
   { src: "/images/pet-odor/pet-odor1.webp", alt: "Pet stain treatment", category: "Pet Odor Removal" },
   { src: "/images/pet-odor/pet-odor2.webp", alt: "Odor elimination service", category: "Pet Odor Removal" },
   
-  // Strip & Wax images
   { src: "/images/strip-wax/strip-wax-1.png", alt: "Floor stripping and waxing", category: "Strip & Wax" },
   
-  // Equipment images
   { src: "/images/equipments/equipments1.jpg", alt: "Professional cleaning equipment", category: "Equipment" },
   { src: "/images/equipments/equipments 2.jpg", alt: "Cleaning machinery", category: "Equipment" },
   { src: "/images/equipments/equipments3.jpg", alt: "Commercial cleaning tools", category: "Equipment" },
@@ -106,6 +161,31 @@ export default function Gallery() {
     }
   };
 
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (selectedImageIndex === null) return;
+      
+      if (e.key === "ArrowLeft") {
+        goToPrevious();
+      } else if (e.key === "ArrowRight") {
+        goToNext();
+      } else if (e.key === "Escape") {
+        closeLightbox();
+      }
+    };
+
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, [selectedImageIndex, filteredImages.length]);
+
+  const handleServiceClick = (category: string) => {
+    setSelectedCategory(category);
+    const gallerySection = document.getElementById("gallery-grid");
+    if (gallerySection) {
+      gallerySection.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
     <>
       <PageMeta 
@@ -133,8 +213,44 @@ export default function Gallery() {
           </div>
         </section>
 
+        {/* Featured Services Section */}
+        <section className="py-12 md:py-16 bg-background">
+          <div className="container mx-auto px-4">
+            <div className="text-center mb-10">
+              <Badge variant="outline" className="mb-4">Browse by Service</Badge>
+              <h2 className="font-heading text-2xl md:text-3xl font-bold text-foreground">
+                Explore Our Work
+              </h2>
+            </div>
+            
+            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+              {serviceCategories.map((service) => (
+                <Card 
+                  key={service.id}
+                  className="group cursor-pointer overflow-hidden"
+                  onClick={() => handleServiceClick(service.category)}
+                  data-testid={`service-card-${service.id}`}
+                >
+                  <div className="relative aspect-square">
+                    <img 
+                      src={service.featuredImage}
+                      alt={service.title}
+                      className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent" />
+                    <div className="absolute bottom-0 left-0 right-0 p-3 text-white">
+                      <service.icon className="h-5 w-5 mb-1" />
+                      <p className="text-sm font-medium leading-tight">{service.title}</p>
+                    </div>
+                  </div>
+                </Card>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* Filter Section */}
-        <section className="py-8 bg-background border-b">
+        <section id="gallery-grid" className="py-8 bg-muted/30 border-y">
           <div className="container mx-auto px-4">
             <div className="flex flex-wrap justify-center gap-2">
               {categories.map((category) => (
@@ -155,6 +271,15 @@ export default function Gallery() {
         {/* Gallery Grid */}
         <section className="py-12 md:py-16 bg-background">
           <div className="container mx-auto px-4">
+            <div className="text-center mb-8">
+              <h2 className="font-heading text-2xl font-bold text-foreground">
+                {selectedCategory === "All" ? "All Our Work" : selectedCategory}
+              </h2>
+              <p className="text-muted-foreground mt-2">
+                {filteredImages.length} {filteredImages.length === 1 ? "image" : "images"}
+              </p>
+            </div>
+            
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
               {filteredImages.map((image, index) => (
                 <div
@@ -240,7 +365,7 @@ export default function Gallery() {
                     {filteredImages[selectedImageIndex].category}
                   </Badge>
                   <p className="text-white/80 text-sm mt-2">
-                    {selectedImageIndex + 1} / {filteredImages.length}
+                    {selectedImageIndex + 1} / {filteredImages.length} (Use arrow keys to navigate)
                   </p>
                 </div>
               </div>

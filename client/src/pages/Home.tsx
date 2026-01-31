@@ -27,23 +27,23 @@ export default function Home() {
       />
     <div className="flex flex-col">
       {/* Hero Section */}
-      <section className="relative py-20 md:py-28 overflow-hidden">
+      <section className="relative py-16 md:py-28 overflow-hidden min-h-[500px] md:min-h-0">
         <div 
-          className="absolute inset-0 bg-cover bg-center"
+          className="absolute inset-0 bg-cover bg-center md:bg-center bg-[position:30%_center]"
           style={{ backgroundImage: "url('/images/janitorial/janitorial-1.jpg')" }}
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/40" />
+        <div className="absolute inset-0 bg-gradient-to-b md:bg-gradient-to-r from-black/85 via-black/70 to-black/50" />
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-2xl">
             <Badge variant="secondary" className="mb-4" data-testid="badge-hero">
               <Shield className="h-3 w-3 mr-1" />
               Licensed & Insured
             </Badge>
-            <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
+            <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-4 md:mb-6 leading-tight">
               Your Trusted Local{" "}
               <span className="text-accent">Cleaning Partner</span>
             </h1>
-            <p className="text-lg md:text-xl text-gray-200 mb-8 leading-relaxed">
+            <p className="text-base md:text-xl text-gray-200 mb-6 md:mb-8 leading-relaxed">
               Family-owned and operated, California Janitorial Services provides
               reliable commercial janitorial and residential cleaning solutions
               using eco-friendly products. Serving Tracy, Stockton, and the Central Valley.
@@ -51,7 +51,7 @@ export default function Home() {
             <div className="flex flex-col sm:flex-row gap-4">
               <Link href="/contact">
                 <Button size="lg" className="gap-2 text-base" data-testid="button-hero-quote">
-                  Request a Quote
+                  Get a Quote
                   <ArrowRight className="h-4 w-4" />
                 </Button>
               </Link>
@@ -86,6 +86,34 @@ export default function Home() {
             </div>
           </div>
         </div>
+      </section>
+
+      {/* Van Animation Section */}
+      <section className="py-8 bg-muted/20 overflow-hidden">
+        <div className="container mx-auto px-4">
+          <div className="relative h-24 md:h-32">
+            <img 
+              src="/images/equipments/equipments5.jpg" 
+              alt="California Janitorial Services Van"
+              className="h-full w-auto object-contain animate-slide-in-van"
+              style={{
+                animation: "slideInVan 2s ease-out forwards",
+              }}
+            />
+          </div>
+        </div>
+        <style>{`
+          @keyframes slideInVan {
+            0% {
+              transform: translateX(-100%);
+              opacity: 0;
+            }
+            100% {
+              transform: translateX(0);
+              opacity: 1;
+            }
+          }
+        `}</style>
       </section>
 
       {/* Services Section */}
@@ -304,7 +332,7 @@ export default function Home() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
               <Button size="lg" variant="secondary" className="gap-2 text-base" data-testid="button-cta-quote">
-                Request a Quote
+                Get a Quote
                 <ArrowRight className="h-4 w-4" />
               </Button>
             </Link>
