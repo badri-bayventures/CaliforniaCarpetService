@@ -29,7 +29,7 @@ This is a professional website for California Janitorial Services LLC (DBA Calif
 - Updated social links: Facebook (janitorialarea), Instagram (californiacarpetservice)
 - Removed "Suede" from Upholstery specialty materials (now: Velvet, Chenille, Blended Fabrics)
 - Improved Gallery lightbox with dark background and better navigation buttons
-- Van animation repositioned absolutely within hero section with CSS masking
+- Van animation as separate section below hero (using van-animation.png), CSS-only left-to-right animation, desktop-only
 
 ## User Preferences
 
