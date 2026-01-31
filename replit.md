@@ -19,6 +19,14 @@ This is a professional website for California Janitorial Services LLC (DBA Calif
 - Updated areas served to Central Valley and Bay Area cities
 - Generated images for pet-odor and strip-wax services
 - Added Gallery link to desktop and mobile navigation
+- Fixed dropdown z-index (z-[10000]) so menus appear above fixed header
+- Standardized all CTA buttons to "Get a Quote" (replaced "Request a Quote")
+- Added ScrollToTop component for automatic scroll on route change
+- Restructured Gallery with service-first featured cards and keyboard navigation (arrows, Escape)
+- Added van animation below hero section (one-time slide-in effect)
+- Added Facebook and Instagram icons to header (desktop) and footer
+- Renamed "Monthly Extras" to "Extra Services (Additional Charge)" on Janitorial page
+- Replaced "Leather" with "Suede" on Upholstery specialty materials
 
 ## User Preferences
 
