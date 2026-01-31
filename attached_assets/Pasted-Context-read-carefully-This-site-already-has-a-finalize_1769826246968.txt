@@ -1,0 +1,87 @@
+Context (read carefully):
+This site already has a finalized hero section and layout that should NOT be redesigned. Previous changes unintentionally cropped the hero image, resized the van, sped up the animation, and introduced extra whitespace. This prompt is to fix only those issues.
+
+HARD CONSTRAINTS (DO NOT VIOLATE)
+Do NOT crop, resize, reposition, or otherwise modify the hero image
+
+Do NOT change the hero section height
+
+Do NOT introduce any new vertical spacing between hero and services
+
+Do NOT refactor or redesign the hero markup
+
+Treat the current hero image as final and locked
+
+VAN IMAGE & ANIMATION REQUIREMENTS
+Van Image Usage
+
+Use the provided van image as-is
+
+Do NOT scale it down — render it at its natural visual size (responsive, but not artificially reduced)
+
+Do NOT crop the van image
+
+Background is already prepared; no masking or image edits required
+
+Positioning
+
+Place the van immediately below the hero section
+
+The van should visually overlap the top of the “Professional Cleaning Solutions” section
+
+Overlap must be achieved using:
+
+position: absolute
+
+z-index higher than the services section
+
+The overlap is intentional and should look natural, not spaced out
+
+Animation Behavior
+
+Animate once only on page load (no loop)
+
+Animation direction: left → right
+
+Duration: 2.5–3 seconds (slow, smooth, premium feel)
+
+Timing: ease-out
+
+Final position should land naturally in the white space after the “Professional Cleaning Solutions” heading
+
+No Layout Side Effects
+
+The animation must NOT push content down
+
+The services section must remain exactly where it is structurally
+
+No added margins, padding, spacers, or wrapper divs that affect flow
+
+Mobile Behavior
+
+Hide the van animation entirely on mobile and small screens
+
+Do not reserve space for it on mobile
+
+TECHNICAL GUIDANCE (FOLLOW PRECISELY)
+Use a wrapper that is position: relative only where required
+
+Van element must be position: absolute
+
+Do NOT modify hero CSS
+
+Do NOT apply overflow hidden to hero or body
+
+Ensure the hero image displays fully (top must not be cropped)
+
+GOAL
+Hero looks exactly like it did before
+
+Van feels like a subtle, branded accent that “drives into” the page
+
+No awkward white space
+
+No layout jumps
+
+No redesign side effects
+
