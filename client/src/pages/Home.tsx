@@ -32,9 +32,9 @@ export default function Home() {
           className="absolute inset-0 bg-cover bg-top"
           style={{ backgroundImage: "url('/images/janitorial/janitorial-1.jpg')" }}
         />
-        <div className="absolute inset-0 bg-gradient-to-b md:bg-gradient-to-r from-black/90 via-black/75 to-black/60" />
-        {/* Additional overlay to hide background text in center-right area */}
-        <div className="absolute inset-0 bg-gradient-to-t from-transparent via-black/30 to-black/40" />
+        <div className="absolute inset-0 bg-gradient-to-b md:bg-gradient-to-r from-black/90 via-black/80 to-black/70" />
+        {/* Additional overlay to better hide background text */}
+        <div className="absolute inset-0 bg-black/40" />
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-2xl">
             <Badge variant="secondary" className="mb-4" data-testid="badge-hero">
