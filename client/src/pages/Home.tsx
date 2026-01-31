@@ -1,3 +1,4 @@
+import { useEffect, useRef, useState } from "react";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -19,6 +20,28 @@ import {
 import { services, testimonials, areasServed, businessInfo } from "@shared/schema";
 
 export default function Home() {
+  const [vanAnimationStarted, setVanAnimationStarted] = useState(false);
+  const servicesSectionRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting && !vanAnimationStarted) {
+            setVanAnimationStarted(true);
+          }
+        });
+      },
+      { threshold: 0.1 }
+    );
+
+    if (servicesSectionRef.current) {
+      observer.observe(servicesSectionRef.current);
+    }
+
+    return () => observer.disconnect();
+  }, [vanAnimationStarted]);
+
   return (
     <>
       <PageMeta 
@@ -91,14 +114,15 @@ export default function Home() {
       </section>
 
       {/* Services Section with Van Animation */}
-      <section className="relative py-16 md:py-20 bg-background overflow-visible">
-        {/* Van Animation - Positioned to overlap 'Our Services' section, not hero */}
+      <section ref={servicesSectionRef} className="relative py-16 md:py-20 bg-background overflow-visible">
+        {/* Van Animation - Triggered by IntersectionObserver */}
         <div 
           className="hidden md:block absolute top-4 left-0 right-0 z-10 pointer-events-none"
         >
           <div
             style={{
-              animation: "slideInVan 2.8s ease-out forwards",
+              transform: vanAnimationStarted ? undefined : "translateX(-100%)",
+              animation: vanAnimationStarted ? "slideInVan 2.8s ease-out forwards" : "none",
             }}
           >
             <img 
