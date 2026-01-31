@@ -26,7 +26,10 @@ This is a professional website for California Janitorial Services LLC (DBA Calif
 - Added van animation below hero section (one-time slide-in effect)
 - Added Facebook and Instagram icons to header (desktop) and footer
 - Renamed "Monthly Extras" to "Extra Services (Additional Charge)" on Janitorial page
-- Replaced "Leather" with "Suede" on Upholstery specialty materials
+- Updated social links: Facebook (janitorialarea), Instagram (californiacarpetservice)
+- Removed "Suede" from Upholstery specialty materials (now: Velvet, Chenille, Blended Fabrics)
+- Improved Gallery lightbox with dark background and better navigation buttons
+- Van animation repositioned absolutely within hero section with CSS masking
 
 ## User Preferences
 
