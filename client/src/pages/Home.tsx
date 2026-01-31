@@ -114,7 +114,7 @@ export default function Home() {
       </section>
 
       {/* Services Section with Van Animation */}
-      <section ref={servicesSectionRef} className="relative py-16 md:py-20 bg-background overflow-visible">
+      <section ref={servicesSectionRef} className="relative py-16 md:py-20 bg-background overflow-x-hidden">
         {/* Van Animation - Triggered by IntersectionObserver */}
         <div 
           className="hidden md:block absolute top-4 left-0 right-0 z-10 pointer-events-none"
