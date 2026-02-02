@@ -126,7 +126,7 @@ export default function Home() {
             }}
           >
             <img 
-              src="/images/van-animation/moving-van.png" 
+              src="/images/van-animation/moving-van-final.png" 
               alt="California Janitorial Services Van"
               className="w-auto h-auto max-h-40 lg:max-h-48 object-contain"
             />

@@ -11,7 +11,6 @@ import {
   Home,
   Building,
   Armchair,
-  Car,
 } from "lucide-react";
 import { businessInfo } from "@shared/schema";
 
@@ -31,7 +30,6 @@ export default function UpholsteryCleaning() {
     { icon: Sofa, text: "Sofas & Couches" },
     { icon: Armchair, text: "Chairs & Recliners" },
     { icon: Building, text: "Office Furniture" },
-    { icon: Car, text: "Auto Interiors" },
   ];
 
   return (
